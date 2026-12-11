@@ -100,6 +100,7 @@ function onOpenMediaStationAdmin(mediaStationId: number): void {
 }
 
 async function onExitMediaStation(): Promise<void> {
+  showTimeOutInfo.value = false;
   actualFolderSearchString.value = null;
   props.inactivityPresenter.stop();
   activeScreen.value = Screen.MediaStation;
